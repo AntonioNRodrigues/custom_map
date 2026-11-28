@@ -5,15 +5,15 @@ This project demonstrates how a `HashMap` works internally using `LinkedList` an
 ## Requirements
 
 - Java 25 (JDK 25)
-- Gradle 9.1.0 or newer (the included Gradle wrapper uses 9.1.0)
+- Maven 3.9 or newer
 
 ## Build and Test
 
 ```bash
-./gradlew test
+mvn clean test
 ```
 
-The Gradle toolchain compiles and runs tests with Java 25.
+Maven compiles with Java 25 and runs the JUnit 5 tests with Surefire.
 
 ## HashMap Overview
 
